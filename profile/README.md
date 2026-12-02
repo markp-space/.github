@@ -1,7 +1,5 @@
 ## Mark P.
 
-Tools for AI-assisted software delivery.
-
 I build products end to end — Python, TypeScript and Rust — and the tooling that
 lets one person ship what used to take a team. Co-founder of
 [Inngo](https://www.inngo.tech), an AI hiring platform.
