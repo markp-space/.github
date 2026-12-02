@@ -1,8 +1,6 @@
 ## Mark P.
 
-I build products end to end — Python, TypeScript and Rust — and the tooling that
-lets one person ship what used to take a team. Co-founder of
-[Inngo](https://www.inngo.tech), an AI hiring platform.
+I build products end to end — with AI absolutely — and the tooling thatlets one person ship what used to take a team.
 
 ### What lives here
 
