@@ -1,6 +1,6 @@
 ## Mark P.
 
-I build products end to end — with AI absolutely — and the tooling thatlets one person ship what used to take a team.
+I build products end to end — with AI absolutely — and the tooling that lets one person ship what used to take a team.
 
 ### What lives here
 
